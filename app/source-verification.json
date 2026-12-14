@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T13:08:34+00:00",
+  "generatedAt": "2026-12-14T18:59:19+00:00",
   "methodology": "Automated URL reachability and page-title agreement audit. This does not replace editorial review of article contents.",
   "summary": {
-    "totalRecords": 12,
-    "sourceCheckedRecords": 12,
-    "withPublicUrl": 12,
+    "totalRecords": 19,
+    "sourceCheckedRecords": 19,
+    "withPublicUrl": 19,
     "withoutPublicUrl": 0,
-    "reachablePublicUrls": 11,
+    "reachablePublicUrls": 18,
     "headlineConfirmed": 0,
-    "manualReviewRequired": 12,
+    "manualReviewRequired": 19,
     "categories": {
-      "discovery-link": 11,
+      "discovery-link": 18,
       "restricted": 1
     }
   },
@@ -27,6 +27,19 @@
       "contentType": "text/html",
       "pageTitle": "Google News",
       "titleMatchScore": 0.139
+    },
+    "GN-11F6E8CF842598": {
+      "recordId": "GN-11F6E8CF842598",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sNGhGY2pHcVVvS1hMdUFORjMyeVpwLWdvS1VVUDVVNHZoSmM0VVJGZGlwSUgyWnN0elRld1ZFY1RBamh0eXVra3ZobFRRb2YtaWhWUy1xZDA1X2VEb0lETEZveTEyMEhpNlNxcktZa21DRnpON014WXNB?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sNGhGY2pHcVVvS1hMdUFORjMyeVpwLWdvS1VVUDVVNHZoSmM0VVJGZGlwSUgyWnN0elRld1ZFY1RBamh0eXVra3ZobFRRb2YtaWhWUy1xZDA1X2VEb0lETEZveTEyMEhpNlNxcktZa21DRnpON014WXNB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.165
     },
     "GN-1C33EF1F370F5C": {
       "recordId": "GN-1C33EF1F370F5C",
@@ -54,6 +67,45 @@
       "pageTitle": "Google News",
       "titleMatchScore": 0.085
     },
+    "GN-39642B1D2725F4": {
+      "recordId": "GN-39642B1D2725F4",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnpSWnlCS3d2RmpRZmFMYW5tU2pqcWN0VDhjemgxMEluOGpieENWMWxRZy1ZWl9Od3Z1eWRKVG1RZjcxaENfOGxtOXA1Rk9NeFB2R0J2QXh6dFJhT3NHWGNzLWhmVGFjZzJQWklUSDJFUVQ0dXNLTjM1UUMxSjhPaklVdkY?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnpSWnlCS3d2RmpRZmFMYW5tU2pqcWN0VDhjemgxMEluOGpieENWMWxRZy1ZWl9Od3Z1eWRKVG1RZjcxaENfOGxtOXA1Rk9NeFB2R0J2QXh6dFJhT3NHWGNzLWhmVGFjZzJQWklUSDJFUVQ0dXNLTjM1UUMxSjhPaklVdkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.083
+    },
+    "GN-4A2A67B0ACA98C": {
+      "recordId": "GN-4A2A67B0ACA98C",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WlFzTmhGSDE4TkJueHB1RHl1TUxEaEpQZUs4TUIxTWd2YzBkQlFUTWdwei1vUDR5Qk56dmkxY2FPSjdoVzNTYlFBemFienlDSWJ2N2F4dmotVUVPRlRPdE5xM1o2Ykp2S3BrQ2FiTVBrWU0?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WlFzTmhGSDE4TkJueHB1RHl1TUxEaEpQZUs4TUIxTWd2YzBkQlFUTWdwei1vUDR5Qk56dmkxY2FPSjdoVzNTYlFBemFienlDSWJ2N2F4dmotVUVPRlRPdE5xM1o2Ykp2S3BrQ2FiTVBrWU0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.154
+    },
+    "GN-5C46AB5384F38E": {
+      "recordId": "GN-5C46AB5384F38E",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG5UQjJTRGEyTERVWVd0SUV4OVhWR3p6amZNVVdIc2pkX0JyZXlGQUNXR05zRUZwd3BsUXotbkdqb0h1ZjJtbFZJbTlFcFA3RlFNX0p6c0J5MVhNaUZCTmtNQ3J5Tk9RMS1relVlM2dHRGhZamF1RnV0RXU3Tk1Nc3dBdV9sekFqam91Yg?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG5UQjJTRGEyTERVWVd0SUV4OVhWR3p6amZNVVdIc2pkX0JyZXlGQUNXR05zRUZwd3BsUXotbkdqb0h1ZjJtbFZJbTlFcFA3RlFNX0p6c0J5MVhNaUZCTmtNQ3J5Tk9RMS1relVlM2dHRGhZamF1RnV0RXU3Tk1Nc3dBdV9sekFqam91Yg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.095
+    },
     "GN-63FCBEABF9C1FA": {
       "recordId": "GN-63FCBEABF9C1FA",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUFl0MFVOeUMwbnBlSm4xTGhVOENCZGxKUmdEclNjR1h4dDQ3ZUF4UTVKVFowWHJOYmFFSlNuclRMa0I4VzNzcTlPdEJIeHZJb0ZPRk1HaTZqRTNuMWJrRWhxVHNPaFNCZzJGNS1HRkhtZXhPbkJhVkxDMjZwaVdzYnNMSFVQWDVQRW5ueHpuaVRZVUNsYm9TenhxRHFnVTRJTmdCLTlzelVKQW40RDZSVGhjS2xKVHY3MVBYam9aSjdVUdIBwgFBVV95cUxQUFl0MFVOeUMwbnBlSm4xTGhVOENCZGxKUmdEclNjR1h4dDQ3ZUF4UTVKVFowWHJOYmFFSlNuclRMa0I4VzNzcTlPdEJIeHZJb0ZPRk1HaTZqRTNuMWJrRWhxVHNPaFNCZzJGNS1HRkhtZXhPbkJhVkxDMjZwaVdzYnNMSFVQWDVQRW5ueHpuaVRZVUNsYm9TenhxRHFnVTRJTmdCLTlzelVKQW40RDZSVGhjS2xKVHY3MVBYam9aSjdVUQ?oc=5",
@@ -66,6 +118,19 @@
       "contentType": null,
       "pageTitle": null,
       "titleMatchScore": null
+    },
+    "GN-7504F9A141EFF3": {
+      "recordId": "GN-7504F9A141EFF3",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakNZcnRlekFjaG5TTE8ycDdFRDBNczlUS1BGRXBfUEhLcHFKWFYyTmhFZHkxYzBCZkFVbEU4TWhIRzFCZWhxckhLcDVfb3pWRzlrQUlPQ0xXN1VmdWx4aVEwNG1nQkdKWmFleTktV1gybVlpN0g5Wkhmd19FT3FyVnZldzdzQQ?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakNZcnRlekFjaG5TTE8ycDdFRDBNczlUS1BGRXBfUEhLcHFKWFYyTmhFZHkxYzBCZkFVbEU4TWhIRzFCZWhxckhLcDVfb3pWRzlrQUlPQ0xXN1VmdWx4aVEwNG1nQkdKWmFleTktV1gybVlpN0g5Wkhmd19FT3FyVnZldzdzQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.12
     },
     "GN-7EE0805B6B480D": {
       "recordId": "GN-7EE0805B6B480D",
@@ -92,6 +157,19 @@
       "contentType": "text/html",
       "pageTitle": "Google News",
       "titleMatchScore": 0.139
+    },
+    "GN-A695765C14CE21": {
+      "recordId": "GN-A695765C14CE21",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXVDTHIzYVZHQk5tbThlNktVdWdEekY4MnBaNzNRa3hMR20wdGdUakpRZGg3bDVzMlQxbE5nOU5NUGd4OG9naHJOZzAyUVVBRWM5OE1KaGdxREhTSEU0TmpiYUtLcE4ycGhucjZkbXJQMGtIQkhtc2JxdFJDRENxMUY2YThSNkpCc1VR?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXVDTHIzYVZHQk5tbThlNktVdWdEekY4MnBaNzNRa3hMR20wdGdUakpRZGg3bDVzMlQxbE5nOU5NUGd4OG9naHJOZzAyUVVBRWM5OE1KaGdxREhTSEU0TmpiYUtLcE4ycGhucjZkbXJQMGtIQkhtc2JxdFJDRENxMUY2YThSNkpCc1VR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.069
     },
     "GN-AA7AA824A5F28F": {
       "recordId": "GN-AA7AA824A5F28F",
@@ -154,6 +232,19 @@
       "checkedAt": "2026-12-07T13:08:34+00:00",
       "httpStatus": 200,
       "finalUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRl9Ud3NrSWRrQkJEazdLRUlCajUwYzItVmVNV1NEbjFoM2V2Z3ZiQl9uWHhBTDdSb3ZlenJDWEpzcEM3RXVSbkZZQ3BEazhHd19CNEgxRmt3WEJ4VlBJQnJwTTloSWRQZjdOaHI2TEtvVEdiTzd1NS1CejBjWjM3REln?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "contentType": "text/html",
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.106
+    },
+    "GN-F7E62CC390FC20": {
+      "recordId": "GN-F7E62CC390FC20",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWZ6Z3ZuS0VCRTZlMlRPXzdOUUVkbWZrWUJ5Vm1rTFdFcnV3WFo4VUFJbENSV3JidWQzcXZCSmZhdTB4UnFwbk9DVFJSaEFMcERtRWpSSms2TW1lZnpybWdKV3UyMDE0NXVZTEtqUzBoamhQdkZrbFR0T1RJYlp3SmJUbG1oS3pKdnc?oc=5",
+      "category": "discovery-link",
+      "displayLabel": "Google News discovery",
+      "explanation": "Google News exposed this item; the publisher article still requires editorial verification.",
+      "checkedAt": "2026-12-14T18:59:19+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWZ6Z3ZuS0VCRTZlMlRPXzdOUUVkbWZrWUJ5Vm1rTFdFcnV3WFo4VUFJbENSV3JidWQzcXZCSmZhdTB4UnFwbk9DVFJSaEFMcERtRWpSSms2TW1lZnpybWdKV3UyMDE0NXVZTEtqUzBoamhQdkZrbFR0T1RJYlp3SmJUbG1oS3pKdnc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "contentType": "text/html",
       "pageTitle": "Google News",
       "titleMatchScore": 0.106
