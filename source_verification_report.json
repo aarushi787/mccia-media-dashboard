@@ -1,20 +1,76 @@
 {
-  "generatedAt": "2026-12-14T18:59:19+00:00",
+  "generatedAt": "2026-12-21T10:25:13+00:00",
   "methodology": "Automated URL reachability and page-title agreement audit. This does not replace editorial review of article contents.",
   "summary": {
-    "totalRecords": 19,
-    "sourceCheckedRecords": 19,
-    "withPublicUrl": 19,
+    "totalRecords": 24,
+    "sourceCheckedRecords": 24,
+    "withPublicUrl": 24,
     "withoutPublicUrl": 0,
-    "reachablePublicUrls": 18,
+    "reachablePublicUrls": 23,
     "headlineConfirmed": 0,
-    "manualReviewRequired": 19,
+    "manualReviewRequired": 24,
     "categories": {
-      "discovery-link": 18,
+      "discovery-link": 23,
       "restricted": 1
     }
   },
   "recordsRequiringManualReview": [
+    {
+      "recordId": "GN-11F6E8CF842598",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sNGhGY2pHcVVvS1hMdUFORjMyeVpwLWdvS1VVUDVVNHZoSmM0VVJGZGlwSUgyWnN0elRld1ZFY1RBamh0eXVra3ZobFRRb2YtaWhWUy1xZDA1X2VEb0lETEZveTEyMEhpNlNxcktZa21DRnpON014WXNB?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.165
+    },
+    {
+      "recordId": "GN-F7E62CC390FC20",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWZ6Z3ZuS0VCRTZlMlRPXzdOUUVkbWZrWUJ5Vm1rTFdFcnV3WFo4VUFJbENSV3JidWQzcXZCSmZhdTB4UnFwbk9DVFJSaEFMcERtRWpSSms2TW1lZnpybWdKV3UyMDE0NXVZTEtqUzBoamhQdkZrbFR0T1RJYlp3SmJUbG1oS3pKdnc?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.106
+    },
+    {
+      "recordId": "GN-4A2A67B0ACA98C",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WlFzTmhGSDE4TkJueHB1RHl1TUxEaEpQZUs4TUIxTWd2YzBkQlFUTWdwei1vUDR5Qk56dmkxY2FPSjdoVzNTYlFBemFienlDSWJ2N2F4dmotVUVPRlRPdE5xM1o2Ykp2S3BrQ2FiTVBrWU0?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.154
+    },
+    {
+      "recordId": "GN-A695765C14CE21",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXVDTHIzYVZHQk5tbThlNktVdWdEekY4MnBaNzNRa3hMR20wdGdUakpRZGg3bDVzMlQxbE5nOU5NUGd4OG9naHJOZzAyUVVBRWM5OE1KaGdxREhTSEU0TmpiYUtLcE4ycGhucjZkbXJQMGtIQkhtc2JxdFJDRENxMUY2YThSNkpCc1VR?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.069
+    },
+    {
+      "recordId": "GN-39642B1D2725F4",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnpSWnlCS3d2RmpRZmFMYW5tU2pqcWN0VDhjemgxMEluOGpieENWMWxRZy1ZWl9Od3Z1eWRKVG1RZjcxaENfOGxtOXA1Rk9NeFB2R0J2QXh6dFJhT3NHWGNzLWhmVGFjZzJQWklUSDJFUVQ0dXNLTjM1UUMxSjhPaklVdkY?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.083
+    },
+    {
+      "recordId": "GN-5C46AB5384F38E",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG5UQjJTRGEyTERVWVd0SUV4OVhWR3p6amZNVVdIc2pkX0JyZXlGQUNXR05zRUZwd3BsUXotbkdqb0h1ZjJtbFZJbTlFcFA3RlFNX0p6c0J5MVhNaUZCTmtNQ3J5Tk9RMS1relVlM2dHRGhZamF1RnV0RXU3Tk1Nc3dBdV9sekFqam91Yg?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.095
+    },
+    {
+      "recordId": "GN-7504F9A141EFF3",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakNZcnRlekFjaG5TTE8ycDdFRDBNczlUS1BGRXBfUEhLcHFKWFYyTmhFZHkxYzBCZkFVbEU4TWhIRzFCZWhxckhLcDVfb3pWRzlrQUlPQ0xXN1VmdWx4aVEwNG1nQkdKWmFleTktV1gybVlpN0g5Wkhmd19FT3FyVnZldzdzQQ?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.12
+    },
     {
       "recordId": "GN-63FCBEABF9C1FA",
       "category": "restricted",
@@ -88,20 +144,28 @@
       "titleMatchScore": 0.164
     },
     {
-      "recordId": "GN-AA7AA824A5F28F",
+      "recordId": "GN-419200C1CB8772",
       "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRkYxektzdEwyMndpMFlDN2JnVVA2dDR1aXcyb1JseFh3ZlVOZllyVGl2R2pFOVZ5Ty13TEl1UUFSYzRpOG5ZY2MyQUdnVHFGSGZwRVY0bmdFa0w1RnlhbGJvVXVfdXNybjBmOHpEMHBieHZaVFNLeWF1Vmk4Y3dQYjJKb3o0VkdZQzR3VXd6RVFVT2FNbUxFbHp1NEVObjU2eFlWMkRIYjNmdDBsZVB0ME11Wm13WDRJNGN0UE96ZC1uTF93UHVNQ1hTLUlRZmNQdFdyUlZwNHA2dktCYkQ00gHkAUFVX3lxTE1nWHNBNEhURFZIazRUVWxscl8zRlRpVjhjMXhDSlZPUWZrQnFnRVV2bC1jR0JJejVnaUhXLXJKTG9EcF80RG9JVU1IS0NNendMdU16N2VqNTd4LXFxWk9ZRm5yZkg1VVNHUmMzaHJpVTdEY1IwZ2xqUVYwN01EUTNHNi1fOENaZFQ3Q2VoMlc2UmdwdFpscDI1YTQ0bHVxM2pmbGNHNFFVTC1ieVdadTU5YTE2bjRfWnNFa1ZkSjR5cXBYc3RyTi1Ec01yQUZRZ3RmVGV5aThvdWZsQi02d2J4OEdneg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGVwbFhEMG02a3hKSUtHc2xhN0lQRlRIV2hzaTlsZTBVYk5ISzF0cERNcU1TcHdiVzZjbkJLWHZIRjFqU3RPWENJUGN2OXNleFpRdllYT2ZYS0FtdnF5WnFnZm92QVVPNFdPdlNPTkdyS3lYdUI2UEVYcG9WOEc5UTJ5bDdkdUFJN1VMTXJKaw?oc=5",
       "httpStatus": 200,
       "pageTitle": "Google News",
-      "titleMatchScore": 0.14
+      "titleMatchScore": 0.101
     },
     {
-      "recordId": "GN-06B957CB4B7E47",
+      "recordId": "GN-2A1E38EF627567",
       "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmF0dUwzQnA2Wmx2RlkyRm9kZG54VmZJd1FXRFI4SWVucFd6dTRzdzJodTV1d2pRaHhteXRWcS1zRFZucE4tUloxX3BBYzhQbGt1cFpEYzB2Tm84QjdXbzMzR1UycU5ETERDMHFUYzVGNXNwcEN6Vk9VOWd1MzExQWdYRWxWQ1F0UlpGZUROZTlSQlk2TlJzQkplVEZDVGotMjl3TDIwc0pWd2VZekFXTS15NjJURkNTa3d2SGJvcVNqSHBtVHNpOGRzR3dhS2pHdEZGX3F2WEU3MUZjNDZNWjdmUHMybzhYRnJvX25ud253NWN30gH6AUFVX3lxTE5jejhRYldGNG12SU9aQnFOSXdMNXluUlEyX21aTjhud1Yya01IREVFM0FjTWpncmlGVHRVSmZJRklRcFRBcGtncEFlbUM5RFF0Zzd5Ulo5Z2dOWWN6S3EyUUZJT0hNcFB1UDRYNW5uZmx3QWJ2NFdKUndzUnozZ2E0bEpxLXpnUGp5SWc5RkhBTmZ4Rk0xUzRKM3lHcDZwTTZETmJJNkhtUlp5MktrZHRDOUQxREQwLVpHWGFRem1GckU2Z3V3dG9hRXl4R1ZtVWhwX2FxdURaTFFiZEZKRWJpTHlwbmJNSmtEQ3g4bmV6cnJmaWZzcG9hN2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3RfVkk3Sk1oM1N5NzQ4aU5JZGE1TUxhc3poUjBUWFd1M2UtT0U0WHpKeDZjWnRKb3k4NF9mLUppWURaeDFRUWgxTlJVcGhUdHZrbW1uSGlaUGlwd1plOWtmQ0JBNTZrdzdQUlU2eFVuTGtrZWxGX3dzYTZydDBFdTBMZw?oc=5",
       "httpStatus": 200,
       "pageTitle": "Google News",
-      "titleMatchScore": 0.139
+      "titleMatchScore": 0.141
+    },
+    {
+      "recordId": "GN-C3E9EED18AC65F",
+      "category": "discovery-link",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0tPeHdpRzY1SjJrWHJhUE9BQjVMMk93UkRHMlV0TlJkZTVudVMzcVQzdW5XRVB6bFBzdnRKNXpqd1U3XzE0Y2Z0VkhNUERMbXBwRnpjbHlYalZVMjB2ajR2NTQwTHBIS2ZneGVRa1RyVktqQTJ6RWpsNTFtSnBlag?oc=5",
+      "httpStatus": 200,
+      "pageTitle": "Google News",
+      "titleMatchScore": 0.088
     },
     {
       "recordId": "GN-82D63A64218B24",
@@ -112,60 +176,36 @@
       "titleMatchScore": 0.139
     },
     {
-      "recordId": "GN-7504F9A141EFF3",
+      "recordId": "GN-AA7AA824A5F28F",
       "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakNZcnRlekFjaG5TTE8ycDdFRDBNczlUS1BGRXBfUEhLcHFKWFYyTmhFZHkxYzBCZkFVbEU4TWhIRzFCZWhxckhLcDVfb3pWRzlrQUlPQ0xXN1VmdWx4aVEwNG1nQkdKWmFleTktV1gybVlpN0g5Wkhmd19FT3FyVnZldzdzQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRkYxektzdEwyMndpMFlDN2JnVVA2dDR1aXcyb1JseFh3ZlVOZllyVGl2R2pFOVZ5Ty13TEl1UUFSYzRpOG5ZY2MyQUdnVHFGSGZwRVY0bmdFa0w1RnlhbGJvVXVfdXNybjBmOHpEMHBieHZaVFNLeWF1Vmk4Y3dQYjJKb3o0VkdZQzR3VXd6RVFVT2FNbUxFbHp1NEVObjU2eFlWMkRIYjNmdDBsZVB0ME11Wm13WDRJNGN0UE96ZC1uTF93UHVNQ1hTLUlRZmNQdFdyUlZwNHA2dktCYkQ00gHkAUFVX3lxTE1nWHNBNEhURFZIazRUVWxscl8zRlRpVjhjMXhDSlZPUWZrQnFnRVV2bC1jR0JJejVnaUhXLXJKTG9EcF80RG9JVU1IS0NNendMdU16N2VqNTd4LXFxWk9ZRm5yZkg1VVNHUmMzaHJpVTdEY1IwZ2xqUVYwN01EUTNHNi1fOENaZFQ3Q2VoMlc2UmdwdFpscDI1YTQ0bHVxM2pmbGNHNFFVTC1ieVdadTU5YTE2bjRfWnNFa1ZkSjR5cXBYc3RyTi1Ec01yQUZRZ3RmVGV5aThvdWZsQi02d2J4OEdneg?oc=5",
       "httpStatus": 200,
       "pageTitle": "Google News",
-      "titleMatchScore": 0.12
+      "titleMatchScore": 0.14
     },
     {
-      "recordId": "GN-4A2A67B0ACA98C",
+      "recordId": "GN-B51CB044F376F8",
       "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0WlFzTmhGSDE4TkJueHB1RHl1TUxEaEpQZUs4TUIxTWd2YzBkQlFUTWdwei1vUDR5Qk56dmkxY2FPSjdoVzNTYlFBemFienlDSWJ2N2F4dmotVUVPRlRPdE5xM1o2Ykp2S3BrQ2FiTVBrWU0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUcyMW9TdE5UUjdkRHBDOHBpVS11bnhydWlRX2VZQndvbFJ2Y0pHQUtoV3JhS19lNHRuZm4xY0NFa0lWYU9lZFdPdG8tRVlZRUxDanpqdW91UlJfUXE2SnFhNVZGcXpId0h5UmVZV29qbFFqTjkybVh0NHNzNGNRbmwza0lsajRWdUdZNzY0QVdHdmpNY3pKbC1feEN4Vl9tSmc?oc=5",
       "httpStatus": 200,
       "pageTitle": "Google News",
-      "titleMatchScore": 0.154
+      "titleMatchScore": 0.071
     },
     {
-      "recordId": "GN-F7E62CC390FC20",
+      "recordId": "GN-4CE36928FE17BA",
       "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWZ6Z3ZuS0VCRTZlMlRPXzdOUUVkbWZrWUJ5Vm1rTFdFcnV3WFo4VUFJbENSV3JidWQzcXZCSmZhdTB4UnFwbk9DVFJSaEFMcERtRWpSSms2TW1lZnpybWdKV3UyMDE0NXVZTEtqUzBoamhQdkZrbFR0T1RJYlp3SmJUbG1oS3pKdnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXJZZU9BQkJFME1GRk9GU1AwVlU1R0d4WFAxSC1RM1Q0eERhdU9qamRMam0zSGdNdGREQlZBQ0djdHgxM3ppeV9fUVJoVDVMRjNScWg4MVhrVWhoWkV3eWd5b2hlLXdxV1dzQUhTaGJVTGZJY2VVakFJdFdXZ3VyWUZQX3RtZERmR240?oc=5",
       "httpStatus": 200,
       "pageTitle": "Google News",
-      "titleMatchScore": 0.106
+      "titleMatchScore": 0.132
     },
     {
-      "recordId": "GN-A695765C14CE21",
+      "recordId": "GN-06B957CB4B7E47",
       "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONXVDTHIzYVZHQk5tbThlNktVdWdEekY4MnBaNzNRa3hMR20wdGdUakpRZGg3bDVzMlQxbE5nOU5NUGd4OG9naHJOZzAyUVVBRWM5OE1KaGdxREhTSEU0TmpiYUtLcE4ycGhucjZkbXJQMGtIQkhtc2JxdFJDRENxMUY2YThSNkpCc1VR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmF0dUwzQnA2Wmx2RlkyRm9kZG54VmZJd1FXRFI4SWVucFd6dTRzdzJodTV1d2pRaHhteXRWcS1zRFZucE4tUloxX3BBYzhQbGt1cFpEYzB2Tm84QjdXbzMzR1UycU5ETERDMHFUYzVGNXNwcEN6Vk9VOWd1MzExQWdYRWxWQ1F0UlpGZUROZTlSQlk2TlJzQkplVEZDVGotMjl3TDIwc0pWd2VZekFXTS15NjJURkNTa3d2SGJvcVNqSHBtVHNpOGRzR3dhS2pHdEZGX3F2WEU3MUZjNDZNWjdmUHMybzhYRnJvX25ud253NWN30gH6AUFVX3lxTE5jejhRYldGNG12SU9aQnFOSXdMNXluUlEyX21aTjhud1Yya01IREVFM0FjTWpncmlGVHRVSmZJRklRcFRBcGtncEFlbUM5RFF0Zzd5Ulo5Z2dOWWN6S3EyUUZJT0hNcFB1UDRYNW5uZmx3QWJ2NFdKUndzUnozZ2E0bEpxLXpnUGp5SWc5RkhBTmZ4Rk0xUzRKM3lHcDZwTTZETmJJNkhtUlp5MktrZHRDOUQxREQwLVpHWGFRem1GckU2Z3V3dG9hRXl4R1ZtVWhwX2FxdURaTFFiZEZKRWJpTHlwbmJNSmtEQ3g4bmV6cnJmaWZzcG9hN2c?oc=5",
       "httpStatus": 200,
       "pageTitle": "Google News",
-      "titleMatchScore": 0.069
-    },
-    {
-      "recordId": "GN-5C46AB5384F38E",
-      "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG5UQjJTRGEyTERVWVd0SUV4OVhWR3p6amZNVVdIc2pkX0JyZXlGQUNXR05zRUZwd3BsUXotbkdqb0h1ZjJtbFZJbTlFcFA3RlFNX0p6c0J5MVhNaUZCTmtNQ3J5Tk9RMS1relVlM2dHRGhZamF1RnV0RXU3Tk1Nc3dBdV9sekFqam91Yg?oc=5",
-      "httpStatus": 200,
-      "pageTitle": "Google News",
-      "titleMatchScore": 0.095
-    },
-    {
-      "recordId": "GN-11F6E8CF842598",
-      "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sNGhGY2pHcVVvS1hMdUFORjMyeVpwLWdvS1VVUDVVNHZoSmM0VVJGZGlwSUgyWnN0elRld1ZFY1RBamh0eXVra3ZobFRRb2YtaWhWUy1xZDA1X2VEb0lETEZveTEyMEhpNlNxcktZa21DRnpON014WXNB?oc=5",
-      "httpStatus": 200,
-      "pageTitle": "Google News",
-      "titleMatchScore": 0.165
-    },
-    {
-      "recordId": "GN-39642B1D2725F4",
-      "category": "discovery-link",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnpSWnlCS3d2RmpRZmFMYW5tU2pqcWN0VDhjemgxMEluOGpieENWMWxRZy1ZWl9Od3Z1eWRKVG1RZjcxaENfOGxtOXA1Rk9NeFB2R0J2QXh6dFJhT3NHWGNzLWhmVGFjZzJQWklUSDJFUVQ0dXNLTjM1UUMxSjhPaklVdkY?oc=5",
-      "httpStatus": 200,
-      "pageTitle": "Google News",
-      "titleMatchScore": 0.083
+      "titleMatchScore": 0.139
     }
   ]
 }
